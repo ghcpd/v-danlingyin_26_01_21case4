@@ -1,0 +1,17 @@
+App Name: Event Discovery
+
+Features:
+- List of events:
+  - Title
+  - Date
+  - Location
+- Filter events by location
+- RSVP button for each event
+
+Behavior:
+- RSVP button toggles between "RSVP" and "Going"
+- Filter updates event list immediately
+
+Constraints:
+- No authentication
+- No persistence
