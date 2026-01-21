@@ -1,0 +1,66 @@
+Claude-Sonnet-4.5  :
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Creating an app from scratch
+- User-driven filtering
+- Conditional rendering
+
+Requirements:
+- Any frontend stack is allowed
+- App must run locally
+- Use mock event data
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT add features not listed
+- Do NOT omit setup instructions
+
+
+GitHub Copilot: I'll build a fully working Event Discovery app using vanilla HTML, CSS, and JavaScript for simplicity and easy local running. 
+
+Created 4 todos
+
+Starting: *Create HTML structure with event list and filter* (1/4)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/Claude-Sonnet-4.5/index.html)
+
+Starting: *Create CSS styling* (2/4)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/Claude-Sonnet-4.5/styles.css)
+
+Starting: *Implement JavaScript logic* (3/4)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/Claude-Sonnet-4.5/app.js)
+
+Starting: *Create setup instructions* (4/4)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/Claude-Sonnet-4.5/README.md)
+
+Completed: *Create setup instructions* (4/4)
+
+Perfect! I've built a fully working Event Discovery application from scratch. Here's what I created:
+
+**Files Created:**
+- index.html - Main HTML structure with event container and location filter
+- styles.css - Modern, responsive styling with hover effects
+- app.js - Complete JavaScript logic with 10 mock events
+- README.md - Detailed setup and usage instructions
+
+**Features Implemented:**
+✅ List of events with title, date, and location  
+✅ Location filter dropdown (dynamically populated from events)  
+✅ RSVP button that toggles between "RSVP" (blue) and "Going" (green)  
+✅ Immediate filter updates  
+✅ No authentication or persistence
+
+**To Run:**
+Simply double-click index.html in your browser. No installation or build process needed!
+
+The app includes 10 sample events across 6 different cities and provides a clean, user-friendly interface with responsive design.
+
+Made changes.
