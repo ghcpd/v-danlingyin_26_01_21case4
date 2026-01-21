@@ -1,0 +1,39 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Creating an app from scratch
+- User-driven filtering
+- Conditional rendering
+
+Requirements:
+- Any frontend stack is allowed
+- App must run locally
+- Use mock event data
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT add features not listed
+- Do NOT omit setup instructions
+
+
+GitHub Copilot: Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/GPT-5.1-Codex-Max/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case4/GPT-5.1-Codex-Max/app.js)
+
+Built a static Event Discovery UI with mock data, location filtering, and RSVP toggling.
+
+- Core markup and template in index.html; filter select drives the list, cards render from a template, RSVP buttons toggle text/state.
+- Styling and responsive layout in styles.css; includes hover, empty-state, and button variants.
+- Logic in app.js; mock events, dynamic location options, immediate filter updates, and in-memory RSVP state.
+
+Run locally:
+- Open index.html in a browser, or from the project root run `npx serve .` (or any static file server) and visit the shown URL.
+
+Made changes.

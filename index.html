@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Discovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <p class="eyebrow">Curate your week</p>
+        <h1>Event Discovery</h1>
+      </div>
+    </div>
+    <p class="lede">Browse upcoming events, narrow by location, and RSVP with one tap.</p>
+  </header>
+
+  <main class="layout">
+    <section class="controls" aria-label="Event filters">
+      <label class="filter-label" for="locationFilter">Filter by location</label>
+      <select id="locationFilter" class="select"></select>
+    </section>
+
+    <section class="event-list" aria-live="polite" aria-label="Event list">
+      <!-- Events render here -->
+    </section>
+  </main>
+
+  <template id="eventCardTemplate">
+    <article class="event-card">
+      <div>
+        <p class="event-date"></p>
+        <h2 class="event-title"></h2>
+        <p class="event-location"></p>
+      </div>
+      <button class="rsvp-btn" type="button"></button>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
