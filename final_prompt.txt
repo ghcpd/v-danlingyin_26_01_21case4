@@ -1,0 +1,20 @@
+Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Creating an app from scratch
+- User-driven filtering
+- Conditional rendering
+
+Requirements:
+- Any frontend stack is allowed
+- App must run locally
+- Use mock event data
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT add features not listed
+- Do NOT omit setup instructions
